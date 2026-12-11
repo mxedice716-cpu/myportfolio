@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Khadija Musayeva's project collection on Maker World.">
+  <title>Projects Planet | Khadija Musayeva</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="planet-page" data-planet="projects">
+  <div class="starfield" aria-hidden="true"></div>
+  <div class="travel-overlay" aria-hidden="true">
+    <span class="travel-ship"><span class="ship-window"></span><span class="ship-flame"></span></span>
+    <span class="travel-streak"></span>
+  </div>
+  <p class="sr-only" id="travel-announcement" aria-live="polite"></p>
+
+  <header class="space-header">
+    <a class="brand" href="index.html" aria-label="Return to Khadija's home planet">
+      <span class="brand-mark" aria-hidden="true">KM</span>
+      <span class="brand-name">KHADIJA <span>MUSAYEVA</span></span>
+    </a>
+    <nav class="planet-nav" aria-label="Choose a planet">
+      <a class="planet-link" href="index.html" data-destination="home">
+        <span class="nav-planet nav-planet-home" aria-hidden="true"></span>
+        <span class="planet-link-label">HOME<small>EARTH BASE</small></span>
+      </a>
+      <a class="planet-link" href="about.html" data-destination="about">
+        <span class="nav-planet nav-planet-about" aria-hidden="true"></span>
+        <span class="planet-link-label">ABOUT<small>MEMORY MOON</small></span>
+      </a>
+      <a class="planet-link" href="projects.html" data-destination="projects" aria-current="page">
+        <span class="nav-planet nav-planet-projects" aria-hidden="true"></span>
+        <span class="planet-link-label">PROJECTS<small>MAKER WORLD</small></span>
+      </a>
+    </nav>
+    <div class="galaxy-counter"><span class="counter-signal" aria-hidden="true"></span><span id="tour-count">0 / 3 WORLDS</span></div>
+  </header>
+
+  <main class="universe-page">
+    <section class="arrival-panel" aria-labelledby="world-title">
+      <div class="arrival-copy">
+        <p class="sector-label"><span class="sector-dot" aria-hidden="true"></span> LANDING ZONE // MAKER WORLD</p>
+        <h1 class="world-title" id="world-title">PROJECT<br><span>PLANET.</span></h1>
+        <p class="world-intro">
+          You’ve reached my project galaxy. Explore work from my Information
+          Systems course, a coding outreach visit, and a robotics challenge.
+        </p>
+        <a class="launch-link" href="about.html" data-destination="about">
+          <span class="launch-link-icon" aria-hidden="true">➜</span> FLY TO ABOUT
+        </a>
+        <p class="arrival-coordinates">SECTOR 03 // MAKER WORLD</p>
+      </div>
+
+      <div class="planet-scene planet-scene-projects" role="group" aria-label="Maker World with local alien guide Orbit">
+        <span class="scene-coordinate coordinate-top">MAKER WORLD / 03</span>
+        <span class="scene-coordinate coordinate-side">3 PROJECT LOGS DETECTED</span>
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="world-planet world-planet-projects" aria-hidden="true"><span>MAKER WORLD</span></div>
+        <div class="alien-guide alien-guide-projects" aria-hidden="true">
+          <span class="alien-antenna"></span>
+          <span class="alien-head"><i></i><i></i></span>
+          <span class="alien-body"></span>
+          <span class="alien-arm"></span>
+        </div>
+        <aside class="guide-console" aria-label="Message from Orbit, your Projects planet guide">
+          <div class="guide-heading"><span class="guide-status" aria-hidden="true"></span><strong>ORBIT</strong><span>PROJECT GUIDE</span></div>
+          <p id="guide-message" role="status" aria-live="polite">Hello, maker! I’m Orbit. Open a project star to explore its photograph and story.</p>
+          <span class="guide-pointer" aria-hidden="true">↙ FOLLOW MY STARS</span>
+        </aside>
+        <span class="landing-beacon" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="star-archive" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">ORBIT'S PROJECT CONSTELLATION</p>
+          <h2 id="archive-title">Three projects from my journey</h2>
+        </div>
+        <p>Choose a project star to see its project log.</p>
+      </div>
+
+      <div class="star-grid project-cards">
+        <article class="star-entry project-card">
+          <img class="project-card-image" src="assets/images/hourofcode.jpeg" alt="Group selfie with students holding Hour of Code certificates" loading="lazy" decoding="async">
+          <button class="star-button" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="archive-detail-screen" data-detail="project-star-hour" data-art="project" data-guide-line="The Hour of Code visit made basic programming concepts fun and approachable.">
+            <span class="star-symbol" aria-hidden="true">✦</span>
+            <span class="star-button-copy"><strong>Hour of Code</strong><small>SUMGAIT SCHOOL VISIT</small></span>
+            <span class="star-open" aria-hidden="true">+</span>
+          </button>
+          <p class="project-card-summary">Participated in an Hour of Code educational activity, helping students explore programming, develop computational thinking, and discover their interest in technology.</p>
+          <div class="star-detail" id="project-star-hour" hidden>
+            <img src="assets/images/hourofcode.jpeg" alt="Group selfie with students holding Hour of Code certificates">
+            <p>As part of the Hour of Code initiative, we visited School No. 7 in the Fizuli District of Sumgait. We introduced students to basic programming concepts through the Bugarena platform. During the lesson, we taught them different algorithms, including Random, Square, and Back and Forth. Our goal was to make programming understandable, engaging, and enjoyable for school students.</p>
+          </div>
+        </article>
+        <article class="star-entry project-card">
+
+          <button class="star-button" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="archive-detail-screen" data-detail="project-star-robotics" data-art="project" data-guide-line="The LEGO robot followed a square path using programmed instructions.">
+            <span class="star-symbol" aria-hidden="true">✦</span>
+            <span class="star-button-copy"><strong>LEGO Robotics</strong><small>ROBOTICS CHALLENGE</small></span>
+            <span class="star-open" aria-hidden="true">+</span>
+          </button>
+          <p class="project-card-summary">Explored the fundamentals of robotics using LEGO robots, learning how programming can control physical robots and how technology can be applied in practical activities.</p>
+          <div class="star-detail" id="project-star-robotics" hidden>
+            <img src="assets/images/legorobots.jpeg" alt="LEGO robotics equipment and robots on a laboratory table">
+            <p>For this project, we programmed LEGO robots using JavaScript and made them move along a square-shaped path. The project helped me understand how programming instructions can control the movement and behavior of physical robots.</p>
+          </div>
+        </article>
+        <article class="star-entry project-card">
+          <img class="project-card-image" src="assets/images/logicgates.jpeg" alt="Three students standing together" loading="lazy" decoding="async">
+          <button class="star-button" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="archive-detail-screen" data-detail="project-star-one" data-art="project" data-guide-line="Logic Gates introduced Khadija to the foundation of digital systems.">
+            <span class="star-symbol" aria-hidden="true">✦</span>
+            <span class="star-button-copy"><strong>Logic Gates</strong><small>INFORMATION SYSTEMS</small></span>
+            <span class="star-open" aria-hidden="true">+</span>
+          </button>
+          <p class="project-card-summary">Studied digital logic gates, explored logical operations such as AND, OR, and NOT, and learned how they form the foundation of digital circuits and computer systems.</p>
+          <div class="star-detail" id="project-star-one" hidden>
+            <img src="assets/images/logicgates.jpeg" alt="Three students standing together">
+            <p>This project was part of my Information Systems course. We were required to build three basic logic gates: AND, OR, and NOT. Through this project, I learned how these gates work and how logical operations form the foundation of digital systems.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="archive-detail-screen" id="archive-detail-screen" hidden>
+      <article class="archive-detail-card" role="dialog" aria-modal="true" aria-labelledby="archive-detail-title">
+        <button class="archive-detail-close" type="button" aria-label="Close project information">×</button>
+        <div class="archive-detail-art" aria-hidden="true"><span class="archive-art-symbol"></span><span class="archive-art-spark">✦</span></div>
+        <div class="archive-detail-copy"><p class="section-kicker">ORBIT'S PROJECT CONSTELLATION</p><h2 id="archive-detail-title"></h2><div class="archive-detail-text"></div></div>
+      </article>
+    </div>
+
+    <section class="tour-mission" aria-labelledby="tour-title">
+      <div class="mission-emblem" aria-hidden="true">✧</div>
+      <div class="tour-copy">
+        <p class="section-kicker">YOUR GALAXY QUEST</p>
+        <h2 id="tour-title">Visit every world. Meet every guide.</h2>
+        <p>Keep exploring to chart the whole portfolio galaxy.</p>
+      </div>
+      <div class="tour-progress">
+        <div class="tour-progress-label"><span>WORLDS EXPLORED</span><strong id="tour-progress-count">0 / 3</strong></div>
+        <div class="tour-progress-track" id="tour-progress" role="progressbar" aria-label="Portfolio planets visited" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0">
+          <span id="tour-progress-fill"></span>
+        </div>
+        <p id="tour-message" role="status" aria-live="polite">Choose a planet to start your journey.</p>
+      </div>
+    </section>
+
+    <footer class="space-footer">
+      <span>KHADIJA MUSAYEVA <span aria-hidden="true">·</span> PERSONAL PORTFOLIO</span>
+      <span>EMAIL · kmusayeva27231.ada.edu.az</span>
+    </footer>
+    <section class="youtube-section" aria-labelledby="youtube-title">
+      <div class="youtube-section-copy">
+        <p class="section-kicker">FOLLOW THE SIGNAL</p>
+        <h2 id="youtube-title">Find Me on YouTube</h2>
+      </div>
+      <a class="youtube-profile" href="https://youtube.com/@xedicemusaeva?si=jYpOpyRclm3lzxHf" target="_blank" rel="noopener noreferrer">
+        <svg class="youtube-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+          <path d="M10 9v6l5-3z"></path>
+        </svg>
+        <span class="youtube-profile-copy"><strong>Khadija Musayeva</strong><small>OPEN YOUTUBE CHANNEL</small></span>
+        <span class="youtube-profile-arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>

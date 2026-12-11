@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Telegram admissions bot concept</title>
+  <desc id="desc">A glowing messaging interface showing an admissions score and university matches.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#151b3a"/><stop offset="1" stop-color="#40264c"/></linearGradient>
+    <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#28365c"/><stop offset="1" stop-color="#18213d"/></linearGradient>
+    <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#ffb5e1"/><stop offset="1" stop-color="#e86aa9"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="720" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="78" cy="68" r="2" fill="#fff"/><circle cx="645" cy="102" r="2" fill="#bff6ff"/><circle cx="608" cy="392" r="2" fill="#fff"/>
+  <circle cx="360" cy="244" r="156" fill="#52dce933" filter="url(#glow)"/>
+  <rect x="163" y="46" width="394" height="388" rx="28" fill="#10182e" stroke="#90dce8" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M163 76a30 30 0 0 1 30-30h334a30 30 0 0 1 30 30v52H163z" fill="#213455"/>
+  <circle cx="202" cy="87" r="23" fill="#46bad0"/><path d="m190 87 28-12-8 26-7-8-7 4 2-9z" fill="#fff"/>
+  <text x="239" y="84" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">ADMISSIONS ASSISTANT</text>
+  <text x="239" y="105" fill="#8fe8ec" font-family="Arial,sans-serif" font-size="12">ONLINE · PYTHON BOT</text>
+  <rect x="188" y="151" width="248" height="70" rx="15" fill="url(#panel)"/>
+  <text x="208" y="179" fill="#dbe9ff" font-family="Arial,sans-serif" font-size="15">Your admission score</text>
+  <text x="208" y="207" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700">587 <tspan fill="#77e6dc" font-size="13">POINTS</tspan></text>
+  <rect x="276" y="236" width="246" height="47" rx="15" fill="#49345d"/>
+  <text x="294" y="265" fill="#f3e5ff" font-family="Arial,sans-serif" font-size="14">Find my matching faculties ✦</text>
+  <rect x="188" y="300" width="334" height="96" rx="16" fill="url(#panel)" stroke="#ff9ed7" stroke-opacity=".5"/>
+  <circle cx="218" cy="332" r="12" fill="url(#pink)"/><path d="m212 332 4 4 8-9" fill="none" stroke="#401d40" stroke-width="2.5"/>
+  <text x="242" y="337" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">University matches</text>
+  <text x="210" y="369" fill="#c6d6ef" font-family="Arial,sans-serif" font-size="13">Information Technology</text>
+  <text x="420" y="369" fill="#8de3dc" font-family="Arial,sans-serif" font-size="12">MATCH 92%</text>
+  <path d="M544 189 584 217 545 233 552 216z" fill="#96efff" opacity=".8"/>
+</svg>

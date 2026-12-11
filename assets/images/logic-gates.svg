@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Logic gates circuit board</title>
+  <desc id="desc">A handmade digital logic circuit diagram with AND, OR, and NOT gates connected by glowing wires.</desc>
+  <defs>
+    <linearGradient id="board" x2="1" y2="1"><stop stop-color="#143a44"/><stop offset="1" stop-color="#172139"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="720" height="480" rx="26" fill="#101728"/>
+  <rect x="35" y="32" width="650" height="416" rx="20" fill="url(#board)" stroke="#67e5c4" stroke-opacity=".45" stroke-width="2"/>
+  <g fill="#a8f4dc" opacity=".6"><circle cx="62" cy="60" r="4"/><circle cx="658" cy="60" r="4"/><circle cx="62" cy="420" r="4"/><circle cx="658" cy="420" r="4"/></g>
+  <text x="72" y="82" fill="#dcfff2" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">BASIC LOGIC · DIGITAL SYSTEMS</text>
+  <path d="M100 149h142m-142 40h142m-142 40h142m-142 40h142m-142 40h142m-142 40h142" fill="none" stroke="#77e8cb" stroke-width="4" filter="url(#glow)"/>
+  <g fill="#fff1a4"><circle cx="100" cy="149" r="7"/><circle cx="100" cy="189" r="7"/><circle cx="100" cy="229" r="7"/><circle cx="100" cy="269" r="7"/><circle cx="100" cy="309" r="7"/><circle cx="100" cy="349" r="7"/></g>
+  <g fill="#22364b" stroke="#a8f4dc" stroke-width="3">
+    <path d="M242 129h49a55 55 0 0 1 0 80h-49z"/>
+    <path d="M242 211h41c36 0 49 14 67 39-18 25-31 39-67 39h-41l28-39z"/>
+    <path d="M242 312h51l39 37-39 37h-51z"/>
+  </g>
+  <g fill="#f3fbff" font-family="Arial,sans-serif" font-size="14" font-weight="700"><text x="263" y="176">AND</text><text x="263" y="255">OR</text><text x="260" y="355">NOT</text></g>
+  <path d="M346 169h77v-38h165M350 250h73v20h165M332 349h91v54h165" fill="none" stroke="#66e5ce" stroke-width="4" filter="url(#glow)"/>
+  <g fill="#ff9fd6" stroke="#ffe0f0" stroke-width="2"><circle cx="590" cy="131" r="14"/><circle cx="590" cy="270" r="14"/><circle cx="590" cy="403" r="14"/></g>
+  <text x="484" y="110" fill="#a9c5d3" font-family="Arial,sans-serif" font-size="12">OUTPUT A</text>
+  <text x="484" y="246" fill="#a9c5d3" font-family="Arial,sans-serif" font-size="12">OUTPUT B</text>
+  <text x="484" y="381" fill="#a9c5d3" font-family="Arial,sans-serif" font-size="12">INVERTED OUTPUT</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">LEGO robotics project</title>
+  <desc id="desc">A student-built LEGO-style robot follows a square path on a dark robotics workshop floor.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#1a2841"/><stop offset="1" stop-color="#10202e"/></linearGradient>
+    <linearGradient id="brick" x2="1" y2="1"><stop stop-color="#ffad70"/><stop offset="1" stop-color="#d95569"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="720" height="480" rx="26" fill="url(#bg)"/>
+  <path d="M0 358h720v122H0z" fill="#121c2d"/>
+  <path d="M147 360v-82h132v-86h142v87h128v81z" fill="none" stroke="#57dfcf" stroke-width="5" stroke-dasharray="11 10" opacity=".7" filter="url(#glow)"/>
+  <path d="M147 360v-82h132" fill="none" stroke="#fff1a1" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(330 166)">
+    <rect x="21" y="12" width="84" height="90" rx="12" fill="url(#brick)" stroke="#ffd19d" stroke-width="3"/>
+    <circle cx="42" cy="12" r="9" fill="#ffcf88"/><circle cx="84" cy="12" r="9" fill="#ffcf88"/>
+    <rect x="32" y="37" width="62" height="35" rx="8" fill="#243b58" stroke="#9af1ed" stroke-width="2"/>
+    <circle cx="51" cy="54" r="6" fill="#7ef3e6"/><circle cx="76" cy="54" r="6" fill="#ffdb83"/>
+    <rect x="46" y="102" width="36" height="31" rx="5" fill="#57bcc1"/>
+    <rect x="5" y="119" width="116" height="31" rx="10" fill="#40536a"/>
+    <circle cx="20" cy="147" r="19" fill="#111827" stroke="#9babc1" stroke-width="5"/><circle cx="105" cy="147" r="19" fill="#111827" stroke="#9babc1" stroke-width="5"/>
+    <path d="M65 102v-32" stroke="#a8f3ec" stroke-width="3"/><circle cx="65" cy="68" r="4" fill="#fff"/>
+  </g>
+  <g fill="#f2d5a5" font-family="Arial,sans-serif"><text x="66" y="80" font-size="14" letter-spacing="2">JAVASCRIPT CONTROL</text><text x="67" y="104" fill="#a9c4da" font-size="12">SQUARE-PATH NAVIGATION</text></g>
+  <path d="M73 135h125v69h-125z" fill="#1a2a3e" stroke="#6ce2d2" stroke-opacity=".7" stroke-width="2"/>
+  <text x="92" y="163" fill="#ffb4da" font-family="monospace" font-size="14">moveForward()</text><text x="92" y="187" fill="#96e8dc" font-family="monospace" font-size="14">turnRight(90)</text>
+  <circle cx="597" cy="116" r="4" fill="#fff"/><circle cx="626" cy="147" r="3" fill="#ffe7a2"/><circle cx="570" cy="171" r="3" fill="#a5eff2"/>
+</svg>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Khadija Musayeva's background, studies, and activities on Memory Moon.">
+  <title>THE SOLAR SYSTEM OF ME — Khadija Musayeva</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="planet-page" data-planet="about">
+  <div class="starfield" aria-hidden="true"></div>
+  <div class="travel-overlay" aria-hidden="true">
+    <span class="travel-ship"><span class="ship-window"></span><span class="ship-flame"></span></span>
+    <span class="travel-streak"></span>
+  </div>
+  <p class="sr-only" id="travel-announcement" aria-live="polite"></p>
+
+  <header class="space-header">
+    <a class="brand" href="index.html" aria-label="Return to Khadija's home planet">
+      <span class="brand-mark" aria-hidden="true">KM</span>
+      <span class="brand-name">KHADIJA <span>MUSAYEVA</span></span>
+    </a>
+    <nav class="planet-nav" aria-label="Choose a planet">
+      <a class="planet-link" href="index.html" data-destination="home">
+        <span class="nav-planet nav-planet-home" aria-hidden="true"></span>
+        <span class="planet-link-label">HOME<small>EARTH BASE</small></span>
+      </a>
+      <a class="planet-link" href="about.html" data-destination="about" aria-current="page">
+        <span class="nav-planet nav-planet-about" aria-hidden="true"></span>
+        <span class="planet-link-label">ABOUT<small>MEMORY MOON</small></span>
+      </a>
+      <a class="planet-link" href="projects.html" data-destination="projects">
+        <span class="nav-planet nav-planet-projects" aria-hidden="true"></span>
+        <span class="planet-link-label">PROJECTS<small>MAKER WORLD</small></span>
+      </a>
+    </nav>
+    <div class="galaxy-counter"><span class="counter-signal" aria-hidden="true"></span><span id="tour-count">0 / 3 WORLDS</span></div>
+  </header>
+
+  <main class="universe-page">
+    <section class="arrival-panel" aria-labelledby="world-title">
+      <div class="arrival-copy">
+        <p class="sector-label"><span class="sector-dot" aria-hidden="true"></span> LANDING ZONE // MEMORY MOON</p>
+        <h1 class="world-title" id="world-title">THE SOLAR SYSTEM<br><span>OF ME.</span></h1>
+        <p class="world-intro">
+          Welcome to my personal galaxy. Explore my story, education, and two
+          project planets to discover what I have been learning and building.
+        </p>
+        <a class="launch-link" href="projects.html" data-destination="projects">
+          <span class="launch-link-icon" aria-hidden="true">➜</span> FLY TO PROJECTS
+        </a>
+        <p class="arrival-coordinates">SECTOR 02 // MEMORY MOON</p>
+      </div>
+
+      <div class="planet-scene planet-scene-about" role="group" aria-label="Memory Moon with local alien guide Mira">
+        <span class="scene-coordinate coordinate-top">MY SOLAR SYSTEM / 02</span>
+        <span class="scene-coordinate coordinate-side">TWO PROJECT SIGNALS DETECTED</span>
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="world-planet world-planet-about" aria-hidden="true"><span>MEMORY MOON</span></div>
+        <div class="alien-guide alien-guide-about" aria-hidden="true">
+          <span class="alien-antenna"></span>
+          <span class="alien-head"><i></i><i></i></span>
+          <span class="alien-body"></span>
+          <span class="alien-arm"></span>
+        </div>
+        <aside class="guide-console" aria-label="Message from Mira, your About planet guide">
+          <div class="guide-heading"><span class="guide-status" aria-hidden="true"></span><strong>MIRA</strong><span>ARCHIVE KEEPER</span></div>
+          <p id="guide-message" role="status" aria-live="polite">Greetings, explorer. I’m Mira. Explore the stars and project planets to discover Khadija’s story.</p>
+          <span class="guide-pointer" aria-hidden="true">↙ FOLLOW MY STARS</span>
+        </aside>
+        <span class="landing-beacon" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="star-archive" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">MIRA'S MEMORY MAP</p>
+          <h2 id="archive-title">A few things about me</h2>
+        </div>
+        <p>Tap a star to read about my background, education, and interests.</p>
+      </div>
+
+      <div class="star-grid">
+        <article class="star-entry">
+          <button class="star-button" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="archive-detail-screen" data-detail="about-star-background" data-art="origin" data-guide-line="Khadija’s story begins in Ganja, Azerbaijan.">
+            <span class="star-symbol" aria-hidden="true">✦</span>
+            <span class="star-button-copy"><strong>ORIGIN STORY</strong><small>BACKGROUND</small></span>
+            <span class="star-open" aria-hidden="true">+</span>
+          </button>
+          <div class="star-detail" id="about-star-background" hidden>
+            <p>Hello! My name is Khadija Musayeva. I completed my school education in Ganja, Azerbaijan, and I am currently studying at ADA University.</p>
+          </div>
+        </article>
+        <article class="star-entry">
+          <button class="star-button" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="archive-detail-screen" data-detail="about-star-study" data-art="study" data-guide-line="Khadija is studying Information Technologies at ADA University.">
+            <span class="star-symbol" aria-hidden="true">✦</span>
+            <span class="star-button-copy"><strong>STUDY RECORD</strong><small>EDUCATION &amp; SKILLS</small></span>
+            <span class="star-open" aria-hidden="true">+</span>
+          </button>
+          <div class="star-detail" id="about-star-study" hidden>
+            <p>I completed my school education in Ganja, Azerbaijan. Currently, I am studying at ADA University in the Faculty of Information Technologies.</p>
+          </div>
+        </article>
+        <article class="star-entry">
+          <button class="star-button" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="archive-detail-screen" data-detail="about-star-activities" data-art="activities" data-guide-line="Khadija loves a good thriller and unexpected plot twists.">
+            <span class="star-symbol" aria-hidden="true">✦</span>
+            <span class="star-button-copy"><strong>ACTIVITY LOG</strong><small>EXPERIENCES &amp; INTERESTS</small></span>
+            <span class="star-open" aria-hidden="true">+</span>
+          </button>
+          <div class="star-detail" id="about-star-activities" hidden>
+            <p>I enjoy watching movies, especially thrillers. I love films that keep me thinking, surprise me with unexpected plot twists, and make me question everything until the very end.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="star-archive project-planet-archive" aria-labelledby="project-planets-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">THE SOLAR SYSTEM OF ME</p>
+          <h2 id="project-planets-title">Two project planets</h2>
+        </div>
+        <p>Choose a planet to open its illustrated project log.</p>
+      </div>
+      <div class="star-grid project-planet-grid">
+        <article class="star-entry">
+          <button class="star-button" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="archive-detail-screen" data-detail="telegram-project-detail" data-art="project" data-guide-line="This planet holds the Telegram admissions bot project.">
+            <span class="star-symbol" aria-hidden="true">✦</span>
+            <span class="star-button-copy"><strong>Telegram Admissions Bot</strong><small>PYTHON PROJECT PLANET</small></span>
+            <span class="star-open" aria-hidden="true">+</span>
+          </button>
+          <div class="star-detail" id="telegram-project-detail" hidden>
+            <img src="assets/images/telegram-bot.svg" alt="Illustration of the Telegram admissions bot calculating an admission score and showing matching faculties">
+            <p>Together with my friend, I developed a Telegram bot using Python to help students calculate their admission scores and find out which university faculties and programs they could qualify for based on their results.</p>
+          </div>
+        </article>
+        <article class="star-entry">
+          <button class="star-button" type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="archive-detail-screen" data-detail="quiz-project-detail" data-art="project" data-guide-line="This planet holds Khadija’s Python quiz game project.">
+            <span class="star-symbol" aria-hidden="true">✦</span>
+            <span class="star-button-copy"><strong>Python Quiz Game</strong><small>FRIENDS' QUIZ PLANET</small></span>
+            <span class="star-open" aria-hidden="true">+</span>
+          </button>
+          <div class="star-detail" id="quiz-project-detail" hidden>
+            <img src="assets/images/python-quiz.svg" alt="Illustration of a Python quiz game with sports, science, movie, and technology categories">
+            <p>I created a Python-based quiz game for my friends featuring 20 questions across different categories, including sports, science, movies, and technology. The project was designed to make learning and testing knowledge more interactive and entertaining.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="archive-detail-screen" id="archive-detail-screen" hidden>
+      <article class="archive-detail-card" role="dialog" aria-modal="true" aria-labelledby="archive-detail-title">
+        <button class="archive-detail-close" type="button" aria-label="Close information page">×</button>
+        <div class="archive-detail-art" aria-hidden="true"><span class="archive-art-symbol"></span><span class="archive-art-spark">✦</span></div>
+        <div class="archive-detail-copy"><p class="section-kicker">MIRA'S MEMORY MAP</p><h2 id="archive-detail-title"></h2><div class="archive-detail-text"></div></div>
+      </article>
+    </div>
+
+    <section class="tour-mission" aria-labelledby="tour-title">
+      <div class="mission-emblem" aria-hidden="true">✧</div>
+      <div class="tour-copy">
+        <p class="section-kicker">YOUR GALAXY QUEST</p>
+        <h2 id="tour-title">Visit every world. Meet every guide.</h2>
+        <p>Keep exploring to chart the whole portfolio galaxy.</p>
+      </div>
+      <div class="tour-progress">
+        <div class="tour-progress-label"><span>WORLDS EXPLORED</span><strong id="tour-progress-count">0 / 3</strong></div>
+        <div class="tour-progress-track" id="tour-progress" role="progressbar" aria-label="Portfolio planets visited" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0">
+          <span id="tour-progress-fill"></span>
+        </div>
+        <p id="tour-message" role="status" aria-live="polite">Choose a planet to start your journey.</p>
+      </div>
+    </section>
+
+    <footer class="space-footer">
+      <span>KHADIJA MUSAYEVA <span aria-hidden="true">·</span> PERSONAL PORTFOLIO</span>
+      <span>EMAIL · kmusayeva27231.ada.edu.az</span>
+    </footer>
+    <section class="youtube-section" aria-labelledby="youtube-title">
+      <div class="youtube-section-copy">
+        <p class="section-kicker">FOLLOW THE SIGNAL</p>
+        <h2 id="youtube-title">Find Me on YouTube</h2>
+      </div>
+      <a class="youtube-profile" href="https://youtube.com/@xedicemusaeva?si=jYpOpyRclm3lzxHf" target="_blank" rel="noopener noreferrer">
+        <svg class="youtube-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+          <path d="M10 9v6l5-3z"></path>
+        </svg>
+        <span class="youtube-profile-copy"><strong>Khadija Musayeva</strong><small>OPEN YOUTUBE CHANNEL</small></span>
+        <span class="youtube-profile-arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>

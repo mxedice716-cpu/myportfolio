@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Join Nova, a little pink alien, on a playful portfolio adventure through Khadija Musayeva's worlds.">
+  <meta name="theme-color" content="#11142a">
+  <title>HOME — THE GALAXY OF MEMORIES</title>
+  <link rel="stylesheet" href="css/adventure.css">
+  <script src="js/adventure.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="wordmark" href="index.html" aria-label="Nova's Lost Parts, home">
+        <span class="wordmark-icon" aria-hidden="true">✦</span>
+        <span>KHADIJA'S <b>UNIVERSE</b></span>
+      </a>
+      <div class="topbar-status"><span class="live-dot"></span><span id="world-label">SIGNAL LOST · EARTH</span></div>
+      <a class="skip-link" href="about.html">Skip to portfolio <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <section class="hud" aria-label="Adventure status">
+      <div class="hud-stat"><span class="hud-icon" aria-hidden="true">✧</span><span><small>STARDUST</small><strong id="coin-count">00</strong></span></div>
+      <div class="hud-mission"><small>CURRENT MISSION</small><strong id="mission-name">A soft landing</strong><span id="mission-hint">Press start when you're ready</span></div>
+      <div class="parts-status" aria-label="Spaceship parts collected">
+        <small>SHIP PARTS</small><span class="part-slots"><i id="part-0">✦</i><i id="part-1">✦</i><i id="part-2">✦</i></span>
+        <strong id="part-count">0 / 3</strong>
+      </div>
+    </section>
+
+    <section class="game-stage" aria-label="Playable adventure">
+      <canvas id="game" width="960" height="500" aria-label="Game world. Use arrow keys or A and D to move, space or W to jump, and E to interact."></canvas>
+      <div class="stage-vignette" aria-hidden="true"></div>
+      <div class="stage-label"><span id="scene-index">PROLOGUE</span><span class="stage-separator">/</span><span id="scene-name">THE CRASH SITE</span></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <div class="interaction-prompt" id="interaction-prompt" aria-live="polite"></div>
+      <div class="mobile-controls" aria-label="Touch controls">
+        <div class="move-controls">
+          <button type="button" data-key="ArrowLeft" aria-label="Move left">←</button>
+          <button type="button" data-key="ArrowRight" aria-label="Move right">→</button>
+        </div>
+        <div class="action-controls">
+          <button type="button" data-key="ArrowUp" aria-label="Jump or steer up">JUMP / ↑</button>
+          <button type="button" data-key="KeyE" aria-label="Interact">ACT</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="game-footer">
+      <p class="controls-hint"><kbd>←</kbd> <kbd>→</kbd> move <span>·</span> <kbd>SPACE</kbd> jump <span>·</span> <kbd>↑</kbd> steer on water <span>·</span> <kbd>E</kbd> interact</p>
+      <a class="sound-toggle" id="sound-toggle" href="#" role="switch" aria-checked="false"><span class="sound-icon" aria-hidden="true">♫</span> SOUND OFF</a>
+    </footer>
+  </main>
+
+  <div class="screen-cover is-visible" id="intro-screen" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+    <div class="intro-card">
+      <div class="intro-art" aria-hidden="true"><div class="crash-planet"></div><div class="crash-ship"><span></span></div><div class="pink-alien"><i></i><i></i><b></b></div><span class="spark spark-a">✦</span><span class="spark spark-b">✧</span></div>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> A TINY PORTFOLIO ADVENTURE</p>
+      <h1 id="intro-title">Lost in the<br><em>wrong galaxy.</em></h1>
+      <p class="intro-text">Nova's spaceship has crash-landed on Earth. Three missing parts are scattered across curious little worlds. Help Nova find them—and discover Khadija's universe along the way.</p>
+      <div class="tutorial"><span class="tutorial-mark" aria-hidden="true">?</span><p><strong>HOW TO PLAY</strong><br>Move with <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>, jump with <kbd>SPACE</kbd>, and press <kbd>E</kbd> near a character or object.</p></div>
+      <button class="primary-button" id="start-button" type="button">START ADVENTURE <span aria-hidden="true">→</span></button>
+      <a class="intro-skip" href="about.html">I'd rather explore the portfolio <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <div class="screen-cover" id="portfolio-screen" role="dialog" aria-modal="true" aria-labelledby="portfolio-title" aria-hidden="true">
+    <article class="portfolio-card">
+      <button class="close-button" id="close-portfolio" type="button" aria-label="Close portfolio page">×</button>
+      <p class="eyebrow"><span class="eyebrow-dot"></span><span id="portfolio-kicker">WORLD UNLOCKED</span></p>
+      <h2 id="portfolio-title">A new world.</h2>
+      <div id="portfolio-content"></div>
+      <button class="primary-button" id="continue-button" type="button">CONTINUE ADVENTURE <span aria-hidden="true">→</span></button>
+    </article>
+  </div>
+
+  <div class="screen-cover" id="ending-screen" role="dialog" aria-modal="true" aria-labelledby="ending-title" aria-hidden="true">
+    <article class="ending-card">
+      <div class="ending-stars" aria-hidden="true">✦　·　✧　　·　✦</div>
+      <div class="goodbye-alien" aria-hidden="true"><span>◉ ◉</span><i>⌣</i></div>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> SIGNAL RECEIVED FROM HOME</p>
+      <h2 id="ending-title">MISSION COMPLETED!</h2>
+      <p class="ending-home-message">Finally, I'm home!</p>
+      <p class="ending-thanks">THANK YOU FOR BEING PART OF MY JOURNEY!</p>
+      <div class="contact-links">
+        <span>EMAIL · kmusayeva27231.ada.edu.az</span>
+      </div>
+      <button class="replay-button" id="replay-button" type="button">↺ &nbsp; PLAY AGAIN</button>
+    </article>
+  </div>
+
+  <template id="home-template">
+    <div class="world-intro home-world">
+      <div class="world-orbit"><span class="orbit-sun">✦</span><span class="orbit-dot orbit-dot-a"></span><span class="orbit-dot orbit-dot-b"></span><span class="orbit-dot orbit-dot-c"></span></div>
+      <div class="world-copy"><p class="world-label">THE GALAXY OF MEMORIES</p><p class="world-message">Welcome, traveler.<br>I'm <strong>Khadija Musayeva</strong>—a student at ADA University with an interest in IT. This little galaxy is where my story begins.</p><div class="world-chips"><span>CURIOUS MIND</span><span>ADA UNIVERSITY</span><span>INTO IT</span></div></div>
+    </div>
+    <div class="mini-facts" aria-label="Personal information stars">
+      <button type="button" class="fact-chip" aria-haspopup="dialog" aria-controls="home-fact-detail" data-fact-title="My Introduction" data-fact-art="intro" data-fact-source="intro-fact"><span aria-hidden="true">✦</span><strong>MY INTRODUCTION</strong><small>ORIGIN SIGNAL</small></button>
+      <button type="button" class="fact-chip" aria-haspopup="dialog" aria-controls="home-fact-detail" data-fact-title="My Education" data-fact-art="education" data-fact-source="education-fact"><span aria-hidden="true">✧</span><strong>EDUCATION</strong><small>LEARNING ORBIT</small></button>
+      <button type="button" class="fact-chip" aria-haspopup="dialog" aria-controls="home-fact-detail" data-fact-title="Skills and Goals" data-fact-art="skills" data-fact-source="skills-fact"><span aria-hidden="true">✦</span><strong>SKILLS &amp; GOALS</strong><small>FUTURE SIGNAL</small></button>
+    </div>
+    <div class="fact-sources" hidden>
+      <div data-fact-source="intro-fact">
+        <p>Hello! My name is Khadija Musayeva. I enjoy watching movies, especially thrillers. I love films that keep me thinking, surprise me with unexpected plot twists, and make me question everything until the very end.</p>
+        <img class="intro-photo" src="assets/images/my-introduction.jpeg" alt="Portrait of Khadija outdoors beside greenery and stone planters" loading="lazy" decoding="async">
+        <section class="movie-collection" aria-labelledby="favorite-movies-title">
+          <h4 id="favorite-movies-title">My Favorite Movies</h4>
+          <ul class="movie-list">
+            <li><span class="movie-poster southpaw" aria-hidden="true"><b>SOUTH<br>PAW</b></span><span>Southpaw</span></li>
+            <li><span class="movie-poster shutter-island" aria-hidden="true"><b>SHUTTER<br>ISLAND</b></span><span>Shutter Island</span></li>
+            <li><span class="movie-poster prisoners" aria-hidden="true"><b>PRISONERS</b></span><span>Prisoners</span></li>
+            <li><span class="movie-poster gone-girl" aria-hidden="true"><b>GONE<br>GIRL</b></span><span>Gone Girl</span></li>
+            <li><span class="movie-poster prestige" aria-hidden="true"><b>THE<br>PRESTIGE</b></span><span>The Prestige</span></li>
+            <li><span class="movie-poster se7en" aria-hidden="true"><b>SE7EN</b></span><span>Se7en</span></li>
+          </ul>
+        </section>
+      </div>
+      <div data-fact-source="education-fact">
+        <p>I completed my school education in Ganja, Azerbaijan. Currently, I am studying at ADA University in the Faculty of Information Technologies.</p>
+      </div>
+      <div data-fact-source="skills-fact">
+        <div class="skill-ratings" aria-label="Programming language skills">
+          <div class="skill-rating">
+            <div class="skill-heading"><strong>Python</strong><span>Intermediate</span></div>
+            <div class="ufo-rating" aria-label="Python: Intermediate, four out of five">
+              <button class="ufo is-lit" type="button" data-ufo="python" aria-label="Python skill indicator 1 of 5, active"><span aria-hidden="true"></span></button>
+              <button class="ufo is-lit" type="button" data-ufo="python" aria-label="Python skill indicator 2 of 5, active"><span aria-hidden="true"></span></button>
+              <button class="ufo is-lit" type="button" data-ufo="python" aria-label="Python skill indicator 3 of 5, active"><span aria-hidden="true"></span></button>
+              <button class="ufo is-lit" type="button" data-ufo="python" aria-label="Python skill indicator 4 of 5, active"><span aria-hidden="true"></span></button>
+              <button class="ufo" type="button" data-ufo="python" aria-label="Python skill indicator 5 of 5, inactive"><span aria-hidden="true"></span></button>
+            </div>
+          </div>
+          <div class="skill-rating">
+            <div class="skill-heading"><strong>C++</strong><span>Below-intermediate</span></div>
+            <div class="ufo-rating" aria-label="C++: Below-intermediate, three out of five">
+              <button class="ufo is-lit" type="button" data-ufo="cpp" aria-label="C++ skill indicator 1 of 5, active"><span aria-hidden="true"></span></button>
+              <button class="ufo is-lit" type="button" data-ufo="cpp" aria-label="C++ skill indicator 2 of 5, active"><span aria-hidden="true"></span></button>
+              <button class="ufo is-lit" type="button" data-ufo="cpp" aria-label="C++ skill indicator 3 of 5, active"><span aria-hidden="true"></span></button>
+              <button class="ufo" type="button" data-ufo="cpp" aria-label="C++ skill indicator 4 of 5, inactive"><span aria-hidden="true"></span></button>
+              <button class="ufo" type="button" data-ufo="cpp" aria-label="C++ skill indicator 5 of 5, inactive"><span aria-hidden="true"></span></button>
+            </div>
+          </div>
+        </div>
+        <section class="mission-panel">
+          <p class="world-label">NEXT MISSION</p>
+          <h4>My Goals</h4>
+          <p>At the moment, my main goal is to develop a deeper understanding of Python and C++. I want to learn these languages thoroughly, understand their structures and logic, and become confident in using them to create more advanced and meaningful projects.</p>
+        </section>
+        <p class="skill-feedback" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="fact-detail-screen" hidden>
+      <article id="home-fact-detail" class="fact-detail-card" role="dialog" aria-modal="true" aria-labelledby="fact-detail-title">
+        <button class="close-button fact-detail-close" type="button" aria-label="Close information page">×</button>
+        <div class="fact-illustration" aria-hidden="true"><span class="fact-art-icon"></span><span class="education-art"><span class="education-alien"><i></i><i></i></span><span class="education-laptop"><i></i></span><span class="education-desk"></span></span><span class="fact-art-spark">✦</span></div>
+        <div class="fact-detail-copy"><p class="world-label">A PERSONAL STAR</p><h3 id="fact-detail-title"></h3><div class="fact-detail-text"></div></div>
+      </article>
+    </div>
+  </template>
+
+  <template id="about-template">
+    <div class="world-intro solar-world">
+      <div class="solar-system" aria-label="Interactive solar system">
+        <span class="sun-core" aria-hidden="true"><span>☼</span></span>
+        <span class="planet-orbit orbit-earth"><button class="solar-planet earth" type="button" aria-haspopup="dialog" aria-controls="planet-detail-panel" data-planet="Telegram Admissions Bot" data-image="assets/images/telegram-bot.svg" data-copy="Together with my friend, I developed a Telegram bot using Python to help students calculate their admission scores and find out which university faculties and programs they could qualify for based on their results." aria-label="Explore the Telegram Admissions Bot project"><span>✦</span></button></span>
+        <span class="planet-orbit orbit-jupiter"><button class="solar-planet jupiter" type="button" aria-haspopup="dialog" aria-controls="planet-detail-panel" data-planet="Python Quiz Game" data-image="assets/images/python-quiz.svg" data-copy="I created a Python-based quiz game for my friends featuring 20 questions across different categories, including sports, science, movies, and technology. The project was designed to make learning and testing knowledge more interactive and entertaining." aria-label="Explore the Python Quiz Game project"><span>✦</span></button></span>
+        <span class="planet-orbit orbit-mars"><button class="solar-planet volunteer" type="button" aria-haspopup="dialog" aria-controls="planet-detail-panel" data-planet="ADA University Volunteer Experience" data-image="assets/images/ada-volunteer-experience.jpeg" data-image-alt="Students gathered for an ADA University volunteer program" data-copy="I participated in a volunteering program at ADA University, where I served as a proctor during the English Language Olympiad. My responsibility was to supervise participants during the competition, monitor the examination process, and help ensure that everything was conducted fairly and according to the rules. This experience helped me develop my sense of responsibility, attention to detail, and communication skills." aria-label="Explore the ADA University Volunteer Experience"><span>✦</span></button></span>
+        <span class="asteroid-belt" aria-hidden="true"></span>
+      </div>
+      <div class="solar-copy"><p class="world-label">THE SOLAR SYSTEM OF ME</p><p class="planet-message" aria-live="polite"><strong>Choose a planet</strong><br>Two projects and a volunteer experience orbit this system. Tap a planet to explore its story.</p><a class="subpage-link" href="about.html">OPEN THE ABOUT ARCHIVE ↗</a></div>
+      <div class="planet-detail-screen" hidden>
+        <article id="planet-detail-panel" class="planet-detail-card" role="dialog" aria-modal="true" aria-labelledby="planet-detail-title">
+          <div class="planet-detail-art"><img class="planet-project-image" src="assets/images/telegram-bot.svg" alt=""><span class="planet-art-moon" aria-hidden="true">✦</span></div>
+          <div class="planet-detail-copy"><p class="world-label">A PLANET IN MY STORY</p><h3 id="planet-detail-title"></h3><p class="planet-detail-text"></p><button class="primary-button back-to-system" type="button">← BACK TO SOLAR SYSTEM</button></div>
+        </article>
+      </div>
+    </div>
+  </template>
+
+  <template id="projects-template">
+    <div class="world-intro project-world">
+      <div class="project-islands" aria-label="Interactive project islands">
+        <button type="button" data-project="01" data-project-name="Logic Gates" data-image="assets/images/logic-gates.svg" data-description="This project was part of my Information Systems course. We were required to build three basic logic gates: AND, OR, and NOT. Through this project, I learned how these gates work and how logical operations form the foundation of digital systems."><span>01</span><small>LOGIC GATES</small></button>
+        <button type="button" data-project="02" data-project-name="Hour of Code" data-image="assets/images/hour-of-code.svg" data-description="As part of the Hour of Code initiative, we visited School No. 7 in the Fizuli District of Sumgait. We introduced students to basic programming concepts through the Bugarena platform. During the lesson, we taught them different algorithms, including Random, Square, and Back and Forth. Our goal was to make programming understandable, engaging, and enjoyable for school students."><span>02</span><small>HOUR OF CODE</small></button>
+        <button type="button" data-project="03" data-project-name="LEGO Robots" data-image="assets/images/lego-robots.svg" data-description="For this project, we had to program LEGO robots using JavaScript and make them move along a square-shaped path. The project helped me understand how programming instructions can control the movement and behavior of physical robots."><span>03</span><small>LEGO ROBOTS</small></button>
+      </div>
+      <div class="project-copy">
+        <p class="world-label">THE CREATIVE UNIVERSE</p>
+        <p class="project-message" aria-live="polite">Pick an island to open a project panel.</p>
+        <a class="subpage-link" href="projects.html">OPEN THE PROJECTS PAGE ↗</a>
+      </div>
+      <div class="project-detail-screen" hidden>
+        <article class="project-detail-card" role="dialog" aria-modal="true" aria-labelledby="project-detail-title">
+          <button class="close-button project-detail-close" type="button" aria-label="Close project information">×</button>
+          <img class="project-detail-image" src="assets/images/logic-gates.svg" alt="">
+          <div class="project-detail-copy"><p class="world-label">PROJECT LOG</p><h3 id="project-detail-title"></h3><p class="project-detail-text"></p></div>
+          <div class="mission-memory-gallery" aria-label="Mission 3 project photographs" hidden>
+            <figure class="mission-memory-photo">
+              <a href="assets/images/hourofcode.jpeg" target="_blank" rel="noopener" aria-label="Open the Hour of Code photograph at full size">
+                <img src="assets/images/hourofcode.jpeg" alt="Students holding certificates during an Hour of Code group photo" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Hour of Code</figcaption>
+            </figure>
+            <figure class="mission-memory-photo">
+              <a href="assets/images/legorobots.jpeg" target="_blank" rel="noopener" aria-label="Open the LEGO Robotics photograph at full size">
+                <img src="assets/images/legorobots.jpeg" alt="LEGO robots and robotics equipment on a laboratory table" loading="lazy" decoding="async">
+              </a>
+              <figcaption>LEGO Robotics</figcaption>
+            </figure>
+            <figure class="mission-memory-photo">
+              <a href="assets/images/logicgates.jpeg" target="_blank" rel="noopener" aria-label="Open the Logic Gates photograph at full size">
+                <img src="assets/images/logicgates.jpeg" alt="Three students standing together" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Logic Gates</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </div>
+  </template>
+
+  <section class="youtube-section" aria-labelledby="youtube-title">
+    <div class="youtube-section-copy">
+      <p class="world-label">FOLLOW THE SIGNAL</p>
+      <h2 id="youtube-title">Find Me on YouTube</h2>
+    </div>
+    <a class="youtube-profile" href="https://youtube.com/@xedicemusaeva?si=jYpOpyRclm3lzxHf" target="_blank" rel="noopener noreferrer">
+      <svg class="youtube-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+        <path d="M10 9v6l5-3z"></path>
+      </svg>
+      <span class="youtube-profile-copy"><strong>Khadija Musayeva</strong><small>OPEN YOUTUBE CHANNEL</small></span>
+      <span class="youtube-profile-arrow" aria-hidden="true">↗</span>
+    </a>
+  </section>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Python quiz game concept</title>
+  <desc id="desc">A colorful quiz game interface with category choices and a multiple-choice question.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102336"/><stop offset="1" stop-color="#34244c"/></linearGradient>
+    <linearGradient id="card" x2="0" y2="1"><stop stop-color="#1d3650"/><stop offset="1" stop-color="#17233e"/></linearGradient>
+    <linearGradient id="py" x2="1" y2="1"><stop stop-color="#ffe17f"/><stop offset=".5" stop-color="#73d9d2"/><stop offset="1" stop-color="#6b80de"/></linearGradient>
+  </defs>
+  <rect width="720" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="83" cy="85" r="2" fill="#fff"/><circle cx="625" cy="75" r="2" fill="#a5f4ed"/><circle cx="614" cy="393" r="2" fill="#fff"/>
+  <rect x="92" y="43" width="536" height="394" rx="26" fill="#111a2e" stroke="#74dbd8" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M92 68a25 25 0 0 1 25-25h486a25 25 0 0 1 25 25v62H92z" fill="#1c2d48"/>
+  <circle cx="130" cy="84" r="22" fill="url(#py)"/><path d="M120 77h17q5 0 5 5v4h-13v5h-9q-5 0-5-5v-4q0-5 5-5zm11-7h9q5 0 5 5v4h-13v-5h-6q0-4 5-4z" fill="#1d2945"/>
+  <text x="168" y="82" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">QUIZ QUEST</text>
+  <text x="168" y="104" fill="#83dfdd" font-family="Arial,sans-serif" font-size="12">20 QUESTIONS · FRIENDS EDITION</text>
+  <rect x="118" y="146" width="484" height="52" rx="14" fill="#202d48"/>
+  <text x="140" y="177" fill="#b7c8df" font-family="Arial,sans-serif" font-size="13">CHOOSE A CATEGORY</text>
+  <rect x="118" y="213" width="108" height="42" rx="12" fill="#a9588c"/><text x="143" y="240" fill="#fff" font-family="Arial,sans-serif" font-size="13">MOVIES</text>
+  <rect x="238" y="213" width="108" height="42" rx="12" fill="#387a91"/><text x="264" y="240" fill="#fff" font-family="Arial,sans-serif" font-size="13">SCIENCE</text>
+  <rect x="358" y="213" width="108" height="42" rx="12" fill="#7260a0"/><text x="385" y="240" fill="#fff" font-family="Arial,sans-serif" font-size="13">SPORTS</text>
+  <rect x="478" y="213" width="108" height="42" rx="12" fill="#567f69"/><text x="494" y="240" fill="#fff" font-family="Arial,sans-serif" font-size="13">TECH</text>
+  <rect x="118" y="274" width="484" height="133" rx="17" fill="url(#card)" stroke="#a981e0" stroke-opacity=".45"/>
+  <text x="145" y="306" fill="#ffb3df" font-family="Arial,sans-serif" font-size="12" font-weight="700">QUESTION 07 / 20</text>
+  <text x="145" y="335" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Which language is named after a comedy show?</text>
+  <rect x="145" y="354" width="198" height="35" rx="10" fill="#3c685f" stroke="#90e4c6"/><text x="165" y="377" fill="#fff" font-family="Arial,sans-serif" font-size="13">A  Python ✓</text>
+  <rect x="356" y="354" width="220" height="35" rx="10" fill="#324d62"/><text x="376" y="377" fill="#e1edfa" font-family="Arial,sans-serif" font-size="13">B  JavaScript</text>
+</svg>

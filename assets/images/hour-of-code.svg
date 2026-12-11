@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Students learning programming</title>
+  <desc id="desc">A classroom coding workshop with learners following colorful algorithm blocks on a large display.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17233c"/><stop offset="1" stop-color="#35244a"/></linearGradient>
+    <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#243d5b"/><stop offset="1" stop-color="#19243b"/></linearGradient>
+  </defs>
+  <rect width="720" height="480" rx="26" fill="url(#bg)"/>
+  <path d="M0 338h720v142H0z" fill="#1a2138"/>
+  <rect x="104" y="47" width="512" height="252" rx="18" fill="#11192b" stroke="#8de8df" stroke-opacity=".55" stroke-width="3"/>
+  <rect x="122" y="65" width="476" height="216" rx="10" fill="url(#screen)"/>
+  <text x="148" y="98" fill="#dffbff" font-family="Arial,sans-serif" font-size="16" font-weight="700">BUGARENA · ALGORITHM LAB</text>
+  <rect x="148" y="121" width="95" height="41" rx="10" fill="#d879b5"/><text x="169" y="147" fill="#fff" font-family="Arial,sans-serif" font-size="13">RANDOM</text>
+  <rect x="256" y="121" width="95" height="41" rx="10" fill="#70c8d0"/><text x="282" y="147" fill="#102535" font-family="Arial,sans-serif" font-size="13">SQUARE</text>
+  <rect x="364" y="121" width="132" height="41" rx="10" fill="#f0bd73"/><text x="383" y="147" fill="#342339" font-family="Arial,sans-serif" font-size="13">BACK &amp; FORTH</text>
+  <path d="M160 214h61l29-30 30 30h62l29-30 30 30h80" fill="none" stroke="#9ef1ca" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="160" cy="214" r="8" fill="#ffb4de"/><circle cx="481" cy="214" r="8" fill="#fff0a0"/>
+  <path d="M360 299v30" stroke="#a0b9cf" stroke-width="10"/><path d="M291 330h138l27 16H264z" fill="#76889f"/>
+  <g>
+    <circle cx="179" cy="356" r="24" fill="#dda06f"/><path d="M144 422q4-43 35-43t35 43" fill="#62c9d1"/>
+    <circle cx="360" cy="351" r="26" fill="#f2bc8b"/><path d="M321 422q3-43 39-43t39 43" fill="#ee86bd"/>
+    <circle cx="541" cy="356" r="24" fill="#b98163"/><path d="M506 422q4-43 35-43t35 43" fill="#8e82dc"/>
+  </g>
+  <g fill="#ffe59e"><path d="m178 378 9 5-9 5-9-5z"/><path d="m359 373 10 5-10 5-10-5z"/><path d="m541 378 9 5-9 5-9-5z"/></g>
+  <text x="286" y="459" fill="#b7c7dc" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">SCHOOL NO. 7 · SUMQAYIT</text>
+</svg>
